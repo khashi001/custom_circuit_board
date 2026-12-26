@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "drv8833kit") (type "KiCad") (uri "${KIPRJMOD}/DRV8833Kit_lib.kicad_sym") (options "") (descr ""))
+)
